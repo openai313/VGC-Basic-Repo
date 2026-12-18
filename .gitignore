@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Build output
+dist/
+build/
+out/
+.render_cache/
+.remotion/
+
+# Media render (besar, jangan di-commit)
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.zip
+
+# Aset mentah besar
+*.psd
+*.ai
+*.aep
+
+# Secrets & env
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
